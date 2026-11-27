@@ -1,0 +1,20 @@
+.visit-regions{display:grid;grid-template-columns:repeat(8,1fr);gap:9px;margin:25px 0}.visit-regions button{padding:12px 5px;border-radius:9px;border:1px solid #f0dadd;background:#ffffff;color:#262120;font-size:13px;font-weight:700}.visit-regions button:hover{background:#fff0f0;border-color:var(--orange)}.visit-regions button.selected{color:var(--navy);background:#f0dadd;border:2px solid var(--orange);padding:11px 4px}.visit-location{background:#fff0f0;border:1px solid #f0dadd;padding:21px;border-radius:12px;margin:0 0 20px}.visit-location strong{font-size:16px}.visit-location p{font-size:13px;color:#262120;margin:9px 0}.visit-location small{color:#262120;font-size:11px}.visit-reserve{width:100%;min-height:58px;font-size:15px}.flow-card p.visit-caption{font-size:11px;color:#262120;text-align:center;line-height:1.8;margin:13px 0 25px}.visit-details{border:1px solid #f0dadd;border-radius:12px;padding:20px;margin-top:22px}.visit-details summary{font-size:14px}.visit-details-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.visit-details h4{font-size:14px;margin:24px 0 10px}.visit-details ul{padding-left:18px;font-size:12px;line-height:2;color:#262120}.visit-details>p{font-size:11px;color:#262120;margin-bottom:0}.visit-inquiry{display:block;width:100%;min-height:135px;border:1px solid #f0dadd;border-radius:9px;padding:15px;font:inherit;font-size:13px;line-height:1.8;resize:vertical;background:#fff0f0;color:var(--navy)}@media(max-width:640px){.visit-regions{grid-template-columns:repeat(4,1fr);gap:8px}.visit-details-grid{grid-template-columns:1fr;gap:0}.visit-details{padding:17px}.visit-reserve{font-size:13px}.visit-location p{font-size:12px}}
+
+
+
+
+/* Regional branch listing and direct Kakao reservation. */
+#activation-flow .visit-regions{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 14px}
+#activation-flow .visit-regions button{border:1px solid #f0dadd;border-radius:24px;min-height:42px;padding:9px 17px;background:#ffffff;color:#262120;font-size:14px}
+#activation-flow .visit-regions button.selected{background:#262120;color:#ffffff;border-color:#262120;padding:9px 17px}
+.visit-branches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:18px}
+.visit-branch{padding:11px 14px;border:1px solid #f0dadd;border-radius:12px;background:white}
+.visit-branch small{display:block;font-size:12px;color:#262120;line-height:1.4;margin-bottom:3px}
+.visit-branch strong{display:block;font-size:15px;line-height:1.4;color:#262120}
+#activation-flow .visit-book{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:14px;border-radius:16px;background:#ffe600;color:#171717;font-size:17px;line-height:1.4;font-weight:800;text-align:center;text-decoration:none}
+#activation-flow .visit-book:focus-visible{outline:3px solid #e60023;outline-offset:3px}
+#activation-flow .visit-caption{text-align:left;font-size:13px;line-height:1.6;margin:12px 0 16px}
+#activation-flow .visit-details{border:0;border-top:1px solid #f0dadd;border-radius:0;padding:14px 0;margin-top:12px}
+@media(max-width:640px){.visit-branches{grid-template-columns:repeat(2,minmax(0,1fr))}#activation-flow .visit-regions button{padding:8px 13px;font-size:13px;min-height:38px}#activation-flow .visit-regions button.selected{padding:8px 13px}#activation-flow .visit-book{font-size:16px;min-height:54px}.visit-branch strong{font-size:15px}}
+
+#activation-flow .visit-branch{text-align:left;cursor:pointer;font-family:inherit;transition:background .15s,border-color .15s}#activation-flow .visit-branch:hover{background:#fff0f0;border-color:#e60023}#activation-flow .visit-branch[aria-pressed="true"]{background:#f0dadd;border-color:#e60023;box-shadow:inset 0 0 0 1px #e60023}#activation-flow .visit-branch:focus-visible{outline:3px solid #e60023;outline-offset:2px}

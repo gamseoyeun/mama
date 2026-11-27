@@ -1,0 +1,33 @@
+/* Tongitda product illustration */
+.hero-art{min-height:460px;border-radius:32px;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 55% 36%,#fff0f0 0%,#fff0f0 45%,#f0dadd 100%);border:1px solid #f0dadd;box-shadow:inset 0 1px 0 #ffffff,0 20px 50px #26212009}
+.hero-art:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,#ffffff80,transparent 45%,#e6002330);pointer-events:none}
+.hero-art:after{content:'';position:absolute;width:230px;height:28px;bottom:33px;left:calc(50% - 95px);border-radius:50%;background:#26212035;filter:blur(17px);z-index:-1}
+.hero-art .orbit{width:385px;height:385px;border:1px solid #e6002325;box-shadow:0 0 0 38px #ffffff18}
+.hero-art .orbit.two{width:300px;height:300px;border-color:#e6002326}
+.hero-art .spark{top:38px;right:29px;font-size:29px;color:#e60023;text-shadow:0 2px 0 #ffffff88}
+.hero-art .floating-chip{top:31px;left:25px;transform:none;font-size:8px;letter-spacing:1.55px;padding:12px 14px;border:1px solid #ffffffd9;background:#ffffffb3;border-radius:30px;box-shadow:0 5px 20px #b800200a;color:#262120}
+.hero-art .floating-chip span{color:#e60023;margin-left:8px}
+.hero-art .phone{width:228px;height:384px;padding:30px 20px;border:0;border-radius:37px;transform:rotate(8deg) translate(12px,2px);background:linear-gradient(145deg,#262120,#262120 47%,#262120);box-shadow:inset 2px 2px 2px #f0dadd6b,inset -3px -2px 3px #262120aa,0 0 0 2px #262120,0 0 0 4px #262120,0 0 0 5px #f0dadd,19px 24px 32px #26212030;z-index:1}
+.hero-art .phone:before{content:'';position:absolute;inset:7px;border-radius:30px;border:1px solid #ffffff12;background:linear-gradient(125deg,#ffffff09,transparent 40%);pointer-events:none}
+.hero-art .phone:after{content:'';position:absolute;left:-7px;top:98px;width:3px;height:35px;border-radius:2px;background:linear-gradient(#262120,#262120);box-shadow:0 45px 0 #262120}
+.hero-art .notch{top:13px;left:76px;width:77px;height:19px;border-radius:12px;background:#262120;box-shadow:inset 0 1px 3px #262120}
+.hero-art .phone-top{position:relative;margin-top:14px;align-items:center;font-size:14px;font-weight:900;letter-spacing:-.07em}
+.hero-art .phone-top span{font-size:10px;letter-spacing:1px;color:#e60023}
+.hero-art .signal{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,#e6002322,#e6002308);border:1px solid #e600233b;margin-top:27px;font-size:25px;color:#e60023;line-height:1}
+.hero-art .phone h2{font-size:21px;margin:18px 0 0;line-height:1.65;font-weight:600;letter-spacing:-.06em;color:#fff0f0}
+.hero-art .phone strong{font-weight:900;color:#e60023}
+.hero-art .sim{bottom:48px;right:22px;width:74px;height:94px;padding:11px 10px;border-radius:9px 20px 9px 9px;transform:rotate(-13deg);border:1px solid #f0dadd;background:linear-gradient(135deg,#f0dadd 0%,#e60023 37%,#e60023 100%);box-shadow:inset 1px 1px 1px #ffffff88,inset -1px -1px 1px #b80020,5px 8px 15px #26212055;font-size:8px;font-weight:700;letter-spacing:1px;color:#262120}
+.hero-art .sim div{position:relative;margin:9px 0 8px;width:29px;height:24px;font-size:0;border:1px solid #b80020;border-radius:4px;background:linear-gradient(90deg,transparent 31%,#b80020 32%,#b80020 35%,transparent 36%,transparent 65%,#b80020 66%,#b80020 69%,transparent 70%),linear-gradient(0deg,transparent 44%,#b80020 45%,#b80020 49%,transparent 50%),linear-gradient(120deg,#f0dadd,#e60023 50%,#e60023);box-shadow:inset 0 1px 1px #ffffff99}
+.hero-art .sim small{font-size:6px;letter-spacing:1.1px}
+.hero-art .phone-bottom{bottom:25px;left:21px;right:21px;display:flex;align-items:center;justify-content:space-between;color:#f0dadd;font-size:8px;letter-spacing:.2px}
+.hero-art .phone-bottom span{margin:0;font-size:13px;color:#e60023}
+.hero-art .floating-benefit{z-index:2;left:22px;bottom:36px;gap:12px;padding:16px 19px;border:1px solid #ffffffd9;border-radius:15px;background:linear-gradient(130deg,#ffffff,#fff0f0);box-shadow:0 12px 30px #26212017,inset 0 1px 0 white;font-size:12px;transform:rotate(-2deg)}
+.hero-art .floating-benefit>span{padding:0;width:31px;height:31px;display:flex;align-items:center;justify-content:center;color:#e60023;background:linear-gradient(145deg,#f0dadd,#f0dadd);border:1px solid #f0dadd;font-size:15px}
+.hero-art .floating-benefit small{font-size:9px;color:#262120;margin-top:5px;font-weight:400}
+.hero-art .art-caption{bottom:17px;right:20px;left:auto;font-size:7px;letter-spacing:1.6px;color:#e60023}
+@media(max-width:640px){.hero-art{min-height:425px;margin:0;border-radius:26px}.hero-art .phone{width:214px;height:365px;padding:28px 18px;transform:rotate(7deg) translate(12px,-2px)}.hero-art .notch{left:69px}.hero-art .phone h2{font-size:20px}.hero-art .floating-chip{top:22px;left:16px;font-size:6px;padding:10px 12px}.hero-art .spark{right:20px;top:29px;font-size:24px}.hero-art .floating-benefit{left:13px;bottom:32px;padding:13px;font-size:11px;gap:9px}.hero-art .floating-benefit small{font-size:8px}.hero-art .art-caption{font-size:6px;right:14px;bottom:13px}}
+.hero-art .phone h2{font-size:27px;line-height:1.55;margin-top:36px;letter-spacing:-.07em;font-weight:700}.hero-art .phone strong{display:block;font-size:27px;white-space:nowrap}
+@media(max-width:640px){.hero-art .phone h2{font-size:25px;margin-top:32px;line-height:1.55}.hero-art .phone strong{font-size:25px}}
+
+
+

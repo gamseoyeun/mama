@@ -1,0 +1,2 @@
+/* Shared consultation routing, including dynamically rendered buttons. */
+(()=>{const chat='http://pf.kakao.com/_pZKmX/chat';document.addEventListener('click',event=>{const button=event.target.closest('[data-modal="contact"]');if(!button||button.textContent.includes('전화 상담'))return;event.preventDefault();event.stopImmediatePropagation();window.open(chat,'_blank','noopener,noreferrer');},true);})();

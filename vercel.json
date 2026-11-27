@@ -1,0 +1,18 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "public",
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/:fragment(ars-content|esim-content|faq-content|lower-content|navigation|plans-content|selfopen-content|trouble-content|usim-content).html",
+      "headers": [
+        {
+          "value": "noindex",
+          "key": "X-Robots-Tag"
+        }
+      ]
+    }
+  ]
+}
